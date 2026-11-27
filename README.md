@@ -7,11 +7,17 @@ Repositorio con proyectos académicos y técnicos enfocados en **optimización n
 ## Estructura del repositorio
 
 Portafolio_RL/
+
 ├── README.md
+
 ├── requirements.txt
+
 ├── OPTIMIZACION_NO_LINEAL/
+
 ├── OPTIMIZACION_COMBINATORIA/
+
 ├── OPTIMIZACION_NUMERICA/
+
 └── MODELIZACION/
 
 ---
