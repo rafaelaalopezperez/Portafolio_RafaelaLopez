@@ -1,6 +1,6 @@
 # Optimización No Lineal y Estocástica: simulación de líneas de espera
 
-Modelo de simulación de eventos discretos en **FlexSim** para evaluar la capacidad operativa de un sistema de atención bajo condiciones estocásticas.
+Modelo de simulación de eventos discretos en **FlexSim** para evaluar la capacidad operativa de un sistema de atención, una farmacia, bajo condiciones estocásticas.
 
 ## Archivo
 [`PROYECTO.fsm`](PROYECTO.fsm) (FlexSim 27.0)
