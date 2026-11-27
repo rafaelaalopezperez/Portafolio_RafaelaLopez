@@ -1,6 +1,6 @@
 # Portafolio de Investigación de Operaciones y Optimización
 
-Repositorio con proyectos académicos y técnicos enfocados en **optimización no lineal**, **optimización combinatoria**, **optimización numérica** y **modelización / simulación** aplicados a logística, cadena de suministro, programación de operaciones y análisis de sistemas.
+Repositorio con proyectos académicos y técnicos enfocados en **optimización no lineal**, **optimización combinatoria**, **optimización numérica**, **modelización y simulación** aplicados a logística, cadena de suministro, programación de operaciones y análisis de sistemas.
 
 ---
 
