@@ -28,3 +28,6 @@ Analizar el comportamiento de la cola y de los servidores para identificar oport
 1. Abrir `PROYECTO.fsm` en FlexSim 27.0 o una versión compatible.
 2. Reiniciar el modelo (*Reset*).
 3. Ejecutarlo (*Run*) y revisar los indicadores en el *Dashboard*.
+
+## Integrantes
+Shirley Apupalo, Rafaela López, Emanuel Salazar y Jacob Saltos.
