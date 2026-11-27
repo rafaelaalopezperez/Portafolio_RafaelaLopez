@@ -1,0 +1,5 @@
+numpy
+autograd
+pandas
+pyodbc
+pulp
