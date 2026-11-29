@@ -12,6 +12,7 @@ Proyectos académicos de **modelización del transporte**, **optimización combi
 | [Optimización Combinatoria](OPTIMIZACION_COMBINATORIA/) | Programación de atención en colas bancarias | Modelo DSM, máquinas paralelas, *Feasibility Pump* | Python (`pulp`, `pyodbc`), SQL Server |
 | [Optimización Numérica](OPTIMIZACION_NUMERICA/) | Modelo predictivo de precios en la industria cosmética | Regresión, Newton, *Trust Region*, descenso del gradiente | Python (`numpy`, `pandas`, `autograd`, `pyodbc`), SQL Server |
 | [Optimización No Lineal y Estocástica](OPTIMIZACION_NO_LINEAL/) | Simulación de líneas de espera | Simulación de eventos discretos con tiempos exponenciales | FlexSim |
+| [Simulación](SIMULACION/) | Simulación de la compra diaria de pitahayas con demanda incierta | Simulación Monte Carlo, modelo del vendedor de periódicos (inventario de un periodo) | C#, Windows Forms |
 
 ---
 
@@ -23,7 +24,8 @@ Portafolio_RafaelaLopez/
 ├── MODELIZACION/
 ├── OPTIMIZACION_COMBINATORIA/
 ├── OPTIMIZACION_NO_LINEAL/
-└── OPTIMIZACION_NUMERICA/
+├── OPTIMIZACION_NUMERICA/
+└── SIMULACION/
 ```
 
 Cada carpeta tiene su propio `README.md` con el problema, los datos y las instrucciones de ejecución.
