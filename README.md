@@ -1,6 +1,6 @@
 # Portafolio de Investigación de Operaciones y Optimización
 
-Proyectos académicos de **modelización del transporte**, **optimización combinatoria**, **optimización numérica** y **optimización no lineal y estocástica**, aplicados a logística, cadena de suministro, programación de operaciones y líneas de espera.
+Proyectos académicos de **modelización del transporte**, **optimización combinatoria**, **optimización numérica**, **optimización no lineal y estocástica** y **simulación matemática**, aplicados a logística, cadena de suministro, programación de operaciones y líneas de espera.
 
 ---
 
